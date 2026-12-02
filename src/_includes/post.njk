@@ -1,34 +1,7 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{% if title %}{{ title }} · {% endif %}Flawed Robot</title>
-<style>
-  body {
-    --text: #1d2330;
-    --muted: #6b7280;
-    max-width: 40rem;
-    margin: 0 auto;
-    padding: 2rem 1rem;
-    font-family: system-ui, sans-serif;
-    line-height: 1.6;
-    color: var(--text);
-  }
+---
+layout: base.njk
+---
 
-  a {
-    color: var(--text);
-  }
-
-  time,
-  nav a {
-    color: var(--muted);
-  }
-</style>
-</head>
-<body>
-IS POST
+UPDATE
 <nav><a href="/">← Flawed Robot</a></nav>
 {{ content | safe }}
-</body>
-</html>
