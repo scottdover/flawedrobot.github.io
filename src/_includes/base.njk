@@ -9,12 +9,23 @@
     body {
       --text: #1d2330;
       --muted: #6b7280;
-      max-width: 40rem;
-      margin: 0 auto;
-      padding: 2rem 1rem;
+      margin: 0;
       font-family: system-ui, sans-serif;
       line-height: 1.6;
       color: var(--text);
+    }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 15% 85%;
+      min-height: 100vh;
+    }
+
+    .nav,
+    .content {
+      box-sizing: border-box;
+      padding: 2rem 1rem;
+      min-width: 0;
     }
 
     a {
@@ -29,8 +40,8 @@
 </head>
 
 <body>
-  <div>
-    <div>
+  <div class="layout">
+    <div class="nav">
       <h1>Flawed Robot</h1>
       <ul>
         {% for post in collections.posts | reverse %}
@@ -38,7 +49,7 @@
         {% endfor %}
       </ul>
     </div>
-    <div>{{ content | safe }}</div>
+    <div class="content">{{ content | safe }}</div>
   </div>
 </body>
 
