@@ -18,8 +18,13 @@ body {
 .nav,
 .content {
   box-sizing: border-box;
-  padding: 2rem 1rem;
   min-width: 0;
+}
+.nav {
+  padding: 0.5rem;
+}
+.content {
+  padding: 2rem 1rem;
 }
 
 .nav {
@@ -92,13 +97,61 @@ nav a {
   color: var(--muted);
 }
 
+.recent-entries {
+  display: none;
+}
+
 .recent-entries ul {
   list-style-type: none;
+  margin: 0;
+  padding: 1.5rem;
 }
-  .recent-entries li {
-    margin-top: 0.75rem;
-  }
-  .recent-entries time {
+.recent-entries li {
+  margin-top: 0.75rem;
+}
+.recent-entries time {
+  display: block;
+  font-size: 0.8rem;
+}
+.recent-entries footer {
+  padding-left: 1.5rem;
+}
+.recent-entries footer a::after {
+  content: "›";
+  content: "›" / "";
+  display: inline-block;
+  margin-left: 0.35em;
+  transition: transform 0.15s ease;
+}
+.recent-entries footer a:hover::after {
+  transform: translateX(3px);
+}
+
+h1 {
+  text-decoration-line: underline;
+  text-decoration-style: wavy;
+  text-underline-offset: 0.5rem;
+  text-decoration-thickness: 3px;
+  text-decoration-color: #e9e3cf;
+}
+h1:has(a):hover {
+  text-decoration-color: #3ad6c4;
+}
+h1 a {
+  text-decoration: none;
+}
+
+.content img {
+  display: block;
+  width: calc(100% + 2rem);
+  height: auto;
+}
+
+@media (width > 860px) {
+  .recent-entries {
     display: block;
-    font-size: 0.8rem;
   }
+  .nav {
+    padding: 2rem 1rem;
+  }
+}
