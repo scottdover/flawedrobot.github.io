@@ -1,0 +1,104 @@
+body {
+  --text: #1d2330;
+  --muted: #6b7280;
+  --bg: #f4f1ea;
+  margin: 0;
+  background: var(--bg);
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+  color: var(--text);
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 20% 80%;
+  min-height: 100vh;
+}
+
+.nav,
+.content {
+  box-sizing: border-box;
+  padding: 2rem 1rem;
+  min-width: 0;
+}
+
+.nav {
+  border-right: #e9e3cf;
+  box-shadow: 0 0 5px #e8e0c4;
+}
+
+.content img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+a {
+  color: var(--text);
+}
+
+.logo {
+  --ink: #1d2330;
+  --metal: #c9d3dd;
+  --accent: #ff5a36;
+  --eye: #3ad6c4;
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 160px;
+  margin: 0 auto;
+}
+
+.logo .stroke {
+  stroke: var(--ink);
+  stroke-width: 6;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.logo .metal {
+  fill: var(--metal);
+}
+
+.logo .ink {
+  fill: var(--ink);
+}
+
+.logo .accent {
+  fill: var(--accent);
+}
+
+.logo .eye {
+  fill: var(--eye);
+}
+
+.logo .crack {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.logo .word {
+  font-family: "Space Grotesk", "Arial Black", sans-serif;
+  font-weight: 700;
+  font-size: 64px;
+  fill: var(--ink);
+}
+
+time,
+nav a {
+  color: var(--muted);
+}
+
+.recent-entries ul {
+  list-style-type: none;
+}
+  .recent-entries li {
+    margin-top: 0.75rem;
+  }
+  .recent-entries time {
+    display: block;
+    font-size: 0.8rem;
+  }
